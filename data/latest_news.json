@@ -1,97 +1,89 @@
 {
-  "update_time": "2026-12-06 16:52:37",
+  "update_time": "2026-12-07 17:50:44",
   "sections": {
     "国内科技新闻": [
       {
-        "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
+        "title": "华锐精密拟7.2亿收购明和通达加码PCB钻针，刀具提价红利渐弱、协同待验证 ｜并购一线",
         "title_en": "",
-        "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……",
-        "url": "https://www.tmtpost.com/8230067.html",
+        "summary": "华锐精密拟收购明和通达，加码PCB钻针。",
+        "url": "https://www.tmtpost.com/8231483.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 15:30:11 +0800"
+        "publish_time": "Mon, 07 Dec 2026 17:29:45 +0800"
       },
       {
-        "title": "RSI来了，AGI还远吗？",
+        "title": "万亿光伏出海大变局",
         "title_en": "",
-        "summary": "RSI正在成为AI创业的新风口。",
-        "url": "https://www.tmtpost.com/8223773.html",
+        "summary": "光伏出海是一道必答题，但2026年的答案，已经和两年前完全不同。",
+        "url": "https://www.tmtpost.com/8231486.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 12:16:43 +0800"
+        "publish_time": "Mon, 07 Dec 2026 16:17:35 +0800"
       },
       {
-        "title": "从追问垄断到自证忠诚：六场听证里的硅谷28年",
+        "title": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
         "title_en": "",
-        "summary": "一部科技权力交接史。",
-        "url": "https://www.tmtpost.com/8229054.html",
+        "summary": "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数据能定范围，真机数据定精度。所有热闹都在把\"瞎摸\"变成\"定向摸\"，但定向摸到最后一步，还是得真机自己伸手。",
+        "url": "https://www.tmtpost.com/8231374.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 09:39:00 +0800"
+        "publish_time": "Mon, 07 Dec 2026 16:17:32 +0800"
       },
       {
-        "title": "关店潮之后：摸索三年，超市是否摸出一条新路？",
+        "title": "3C 风波背后，安克还困在组织里",
         "title_en": "",
-        "summary": "三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。",
-        "url": "https://www.tmtpost.com/8230211.html",
+        "summary": "最精密的“总统制”沙盘，没留住打硬仗的将军",
+        "url": "https://www.tmtpost.com/8231230.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 09:25:49 +0800"
+        "publish_time": "Mon, 07 Dec 2026 16:17:29 +0800"
       },
       {
-        "title": "短剧放慢，不是惩罚，是补考",
+        "title": "人均价值2800万美元，17岁陈广宇加入一场豪赌",
         "title_en": "",
-        "summary": "广电整治之后，短剧还是字节的天下。",
-        "url": "https://www.tmtpost.com/8230254.html",
+        "summary": "种子轮融资12亿美元的Discovery Loop，买下了陈广宇这颗“种子”。",
+        "url": "https://www.tmtpost.com/8231449.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 09:25:44 +0800"
+        "publish_time": "Mon, 07 Dec 2026 15:59:07 +0800"
       },
       {
-        "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+        "title": "谁在爆炒九阳股份？",
         "title_en": "",
-        "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
-        "url": "https://www.tmtpost.com/8230262.html",
+        "summary": "业绩全面承压，股价连续涨停",
+        "url": "https://www.tmtpost.com/8231038.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 09:25:38 +0800"
+        "publish_time": "Mon, 07 Dec 2026 15:59:06 +0800"
       },
       {
-        "title": "汽车出口专列破万，铁路运车的生意变天了",
+        "title": "密码学的量子倒计时",
         "title_en": "",
-        "summary": "整车出口斜率放缓后，押注动力电池。",
-        "url": "https://www.tmtpost.com/8230329.html",
+        "summary": "当量子计算与 AI 双重浪潮扑面而来，整个互联网赖以生存的加密基石正在被重新审视。",
+        "url": "https://www.tmtpost.com/8231307.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 09:14:46 +0800"
+        "publish_time": "Mon, 07 Dec 2026 15:59:04 +0800"
       },
       {
-        "title": "船一延期，这座县级市的外贸就掉一成；船一交付，一年就涨五成",
+        "title": "巴西一年弃掉数百亿度电，中国储能企业的机会来了",
         "title_en": "",
-        "summary": "一座县级市能把最重的和最轻的都造出来，这已经很难；可总装这一段的命，是跟着船期走的。",
-        "url": "https://www.tmtpost.com/8230341.html",
+        "summary": "中国储能厂商，早已提前在巴西落子",
+        "url": "https://www.tmtpost.com/8231173.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sun, 06 Dec 2026 09:14:41 +0800"
+        "publish_time": "Mon, 07 Dec 2026 15:59:02 +0800"
       },
       {
-        "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+        "title": "硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE",
         "title_en": "",
-        "summary": "AI砸出来的坑，谁来填?",
-        "url": "https://www.tmtpost.com/8230137.html",
+        "summary": "兴奋与焦虑之外，一个多面的硅谷正在成形。",
+        "url": "https://www.tmtpost.com/8231445.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sat, 05 Dec 2026 18:55:48 +0800"
+        "publish_time": "Mon, 07 Dec 2026 15:16:27 +0800"
       },
       {
-        "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+        "title": "餐饮IPO寒冬里的第一声钟响：为什么是袁记云饺？",
         "title_en": "",
-        "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
-        "url": "https://www.tmtpost.com/8230048.html",
+        "summary": "这早已不是凭借热门赛道便能获得高估值的年代了。",
+        "url": "https://www.tmtpost.com/8231212.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Sat, 05 Dec 2026 18:44:38 +0800"
+        "publish_time": "Mon, 07 Dec 2026 14:25:41 +0800"
       }
     ],
     "国际科技新闻": [
-      {
-        "title": "OpenAI、Anthropic又共同发声 互联网即将暴露一大批风险？ - cnBeta.COM",
-        "title_en": "",
-        "summary": "OpenAI、Anthropic又共同发声 互联网即将暴露一大批风险？&nbsp;&nbsp;cnBeta.COM",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9scGtFTnMwdEROelpmZXhPeVdFUlJKTUJXQnVEQ3djX2lhM1c4UHhPY1ZzSzBaSUplRUc3UGFNal9ZemZ5STM4ZDVGa1hOY1FkV09kVUdQcw?oc=5",
-        "source": "cnBeta.COM",
-        "publish_time": "Sun, 06 Dec 2026 08:13:06 GMT"
-      },
       {
         "title": "九家科技巨头签署后量子密码声明，却未给出期限 - Pasquale Pillitteri",
         "title_en": "",
@@ -99,14 +91,6 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTlRtbk5ILUtjOGpsV0tfcm9GeDFkZkgwOEItM3ZsVG1LM1c0YzlkZU9YbFZlVXI5SThEQklwcEhwazdmUFZ2VmJNUGxNd1hsWEdiTDUzUDh1aVcxMHFHdVBxUXVxanlGN0NPNHgzdEE4WWRweEVhVFY5djhuSm12VzNadFh3VWFQRl9sdjhqOTc1dm5mODk1alpmQQ?oc=5",
         "source": "Pasquale Pillitteri",
         "publish_time": "Sat, 05 Dec 2026 23:53:39 GMT"
-      },
-      {
-        "title": "Meta 据报拟豪掷数百亿美元“租” 算力；MiniMax M4“未发先火” 股价飙涨｜今日重要消息回顾｜长桥证券 - Longbridge",
-        "title_en": "",
-        "summary": "Meta 据报拟豪掷数百亿美元“租” 算力；MiniMax M4“未发先火” 股价飙涨｜今日重要消息回顾｜长桥证券&nbsp;&nbsp;Longbridge",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBETUdUTjktQkY3QlZMLVlDcVBvVHlGYnZ5NVBReHJJR0syOXVUTXFlUG5KVVBpYzhqWHpRYVFDeGh3RDM5aHEyNXctM1dmSzhwZGMxY2VDTkJkYzlOdE5N?oc=5",
-        "source": "Longbridge",
-        "publish_time": "Thu, 03 Dec 2026 08:26:21 GMT"
       },
       {
         "title": "谁在给AI付账单：八大科技巨头的万亿投注版图 - ThePaper.cn",
@@ -149,12 +133,12 @@
         "publish_time": "Wed, 14 Jan 2026 08:00:00 GMT"
       },
       {
-        "title": "报道称NSA要求OpenAI和Anthropic暂停密码学研究 - Pasquale Pillitteri",
+        "title": "硅谷AI大佬迁徙图谱：32人易职，有人反复横跳，苹果最伤 - 新浪财经",
         "title_en": "",
-        "summary": "报道称NSA要求OpenAI和Anthropic暂停密码学研究&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVk3azU1MjI0bFdpZURQVDRBenJ1SUpGd2p1TEs5U0dPRkRPUmtVcGRKaW5iU09aU3VSZ2ExV3Z2ajdXVlV4YnpESFUyM2JtLW5wRE9KSWJLTFNvWDFGN1c2cDFPbUd1R0ttRzRuZEJ1dnd1YV9JV09uNEZONkxQeldjUk1wQmlVN3dyYjk5dVgzeEstOVE?oc=5",
-        "source": "Pasquale Pillitteri",
-        "publish_time": "Thu, 03 Dec 2026 22:53:01 GMT"
+        "summary": "硅谷AI大佬迁徙图谱：32人易职，有人反复横跳，苹果最伤&nbsp;&nbsp;新浪财经",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NbG92aTM2MV82RHdBVDRpOTZMcTJKSUNqMGQ3OTlzNTR1UnkzWE9LNDlXZF9hbkhuYTRKc3RjbHpCOVRzSEVaanhOOURsUTRSQnBuUTBFTmNsN0QtM0RQOEtQcHNqcWNHbnR5UFB3YTM0VHMzT1lJZUhOMFI?oc=5",
+        "source": "新浪财经",
+        "publish_time": "Mon, 19 Jan 2026 08:00:00 GMT"
       },
       {
         "title": "2025 AI巨头“全员恶人”：恩怨、爱恨与算计 - 36氪",
@@ -163,6 +147,22 @@
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iZDVtMGx6elE4U2otQnZaOW53dXNDQXdUbGJBcU01NjdLazZNaUpacFBZLUMwTEMtdk9HMzBxVUVjZ2hDT01TWDlCaExRdw?oc=5",
         "source": "36氪",
         "publish_time": "Tue, 06 Jan 2026 08:00:00 GMT"
+      },
+      {
+        "title": "AI聊天机器人会把你的私密对话保存多久？六大服务对比 - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "AI聊天机器人会把你的私密对话保存多久？六大服务对比&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW1FX1ZMemxIRHVpMy0wcVZITTdXYkZLODQzc1IxbnNwU1JVWjBhejdjTGZrNmNHSXBaX0hpUjdzLWtSRk5zXzBMOTRKNnR5OTl6Z3F3SDAtdnAyMWtwNGJQa2xhLXBQTGN3YkoxR25hQldpbmpERHo0Z0tDNUpEU2FvVGEyTnhHdXJqWVhrcmpLZUhJSW5F?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Wed, 18 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "苹果支持社区宣布关闭，11月20日起停用，帖子需自行保存 - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "苹果支持社区宣布关闭，11月20日起停用，帖子需自行保存&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUHhObUZVU0xldG1EWW15X3k3VnYwVF9lWlJvV1R6cGxQa2ZacmZpT0pkYkVmeWdGaXBJUmlaTkh3QllUZGZrdXRwSTFXcDhEMURhYzQyMWZQYzd6Rk1PS2NfTFBTZERLbHhyMzF6eHUyQTRERWlkbDdsSDRwZThhblgyVFRkcnNpU3hPMg?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Fri, 20 Nov 2026 08:00:00 GMT"
       }
     ],
     "国内新消费新闻": [],
