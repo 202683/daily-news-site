@@ -1,105 +1,89 @@
 {
-  "update_time": "2026-12-22 15:33:22",
+  "update_time": "2026-12-23 15:16:04",
   "sections": {
     "国内科技新闻": [
       {
-        "title": "CES前瞻：中国眼镜军团列阵CES，半成品大杂烩？",
+        "title": "福建出台新能源集中报价新规！三条红线划定，跨集团、跨省一律不行",
         "title_en": "",
-        "summary": "国产智能眼镜出货暴涨，但96%为无屏、Meta占94%，带屏仅4%且退货率最高70%，漏光、断连、过热、续航短、配镜渠道难等问题突出；光学成本与云端API拖累盈利。Meta靠无屏和线下门店成功。行业泡沫加速出清，CES 2027成硬核玩家终考。",
-        "url": "https://www.tmtpost.com/8249104.html",
+        "summary": "新能源可以抱团报价，但不能随意组团。",
+        "url": "https://www.tmtpost.com/8250130.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 15:16:30 +0800"
+        "publish_time": "Wed, 23 Dec 2026 14:56:34 +0800"
       },
       {
-        "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+        "title": "你收到GPT的广告弹窗了么？",
         "title_en": "",
-        "summary": "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into how AI is moving beyond the screen and into the real world.",
-        "url": "https://www.tmtpost.com/8249081.html",
+        "summary": "付费用户也没躲过OpenAI的广告弹窗",
+        "url": "https://www.tmtpost.com/8250484.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 12:31:17 +0800"
+        "publish_time": "Wed, 23 Dec 2026 14:28:10 +0800"
       },
       {
-        "title": "五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
+        "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
         "title_en": "",
-        "summary": "五粮液的年轻化，正从“做一款低度酒”的产品战术，升级为“重构品牌叙事”的系统工程。",
-        "url": "https://www.tmtpost.com/8248992.html",
+        "summary": "100%的代码由AI编写，Anthropic的程序员反而更忙了",
+        "url": "https://www.tmtpost.com/8249038.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 12:30:16 +0800"
+        "publish_time": "Wed, 23 Dec 2026 12:57:00 +0800"
       },
       {
-        "title": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
+        "title": "给茶饮创始人的出海指南：2026，海外市场换了新玩法",
         "title_en": "",
-        "summary": "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。",
-        "url": "https://www.tmtpost.com/8248997.html",
+        "summary": "减速，不是撤退，而是换挡。",
+        "url": "https://www.tmtpost.com/8250161.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 11:58:00 +0800"
+        "publish_time": "Wed, 23 Dec 2026 12:51:58 +0800"
       },
       {
-        "title": "AI短剧横扫海外，为什么还是不赚钱？",
+        "title": "2026年AI上市成绩单：58家企业扎堆上市，AI产业链进入估值分层时代",
         "title_en": "",
-        "summary": "分钟1000元的短剧，护城河还在模型之外",
-        "url": "https://www.tmtpost.com/8248926.html",
+        "summary": "2026年，AI产业链IPO“冷热分化”。",
+        "url": "https://www.tmtpost.com/8250249.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 11:33:12 +0800"
+        "publish_time": "Wed, 23 Dec 2026 12:40:23 +0800"
       },
       {
-        "title": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
+        "title": "擦亮职场健康底色，探索健康企业建设路径",
         "title_en": "",
-        "summary": "新增产能如何消化待解",
-        "url": "https://www.tmtpost.com/8248671.html",
+        "summary": "“心理健康是健康的重要组成部分。职工长期身处工作场景，工作强度、作息、人际关系、组织文化等，都会持续影响其身心健康。因此，提升职工幸福感、赋能企业发展，不能只关注传统职业病危害和疾病的发现、治疗，还要综合考量各类影响劳动者身心健康的因素，抓实日常健康促进和源头预防。”",
+        "url": "https://www.tmtpost.com/8250234.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 11:28:03 +0800"
+        "publish_time": "Wed, 23 Dec 2026 12:25:28 +0800"
       },
       {
-        "title": "LibTV的“危险游戏”",
+        "title": "AI喧嚣中，张朝阳把搜狐押回“人”",
         "title_en": "",
-        "summary": "借巨头的模型，做自己的生意。",
-        "url": "https://www.tmtpost.com/8248835.html",
+        "summary": "当算法信息流和AI生成内容填满屏幕，真人表达与真实关系反而成了稀缺品。搜狐视频关注流，是搜狐在“信息获取”与“人际连接”两条互联网主线之间的重新选择，也是张朝阳在AI时代对社交产品的一次再思考。",
+        "url": "https://www.tmtpost.com/8248892.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 10:19:57 +0800"
+        "publish_time": "Wed, 23 Dec 2026 11:47:03 +0800"
       },
       {
-        "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+        "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
         "title_en": "",
-        "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
-        "url": "https://www.tmtpost.com/8244191.html",
+        "summary": "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。",
+        "url": "https://www.tmtpost.com/8250169.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 10:13:26 +0800"
+        "publish_time": "Wed, 23 Dec 2026 11:29:45 +0800"
       },
       {
-        "title": "全新ET5T背后，蔚来正在放下过去的执念",
+        "title": "时隔近9年，《电力法》迎来再修订！给储能“立户”，行业改按系统贡献分钱",
         "title_en": "",
-        "summary": "“后来在做新一代ET5T产品立项的时候，我打了一下自己的脸”。",
-        "url": "https://www.tmtpost.com/8248734.html",
+        "summary": "电力法修订确立储能独立主体地位，行业转向拼系统贡献。",
+        "url": "https://www.tmtpost.com/8250126.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 10:12:44 +0800"
+        "publish_time": "Wed, 23 Dec 2026 11:16:07 +0800"
       },
       {
-        "title": "全世界反Anthropic者联合起来",
+        "title": "追觅，刷上了“京东白条”",
         "title_en": "",
-        "summary": "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利他主义（简称EA）圈子是“弥赛亚式邪教”。",
-        "url": "https://www.tmtpost.com/8248746.html",
+        "summary": "京东救得了追觅，管得住俞浩吗？",
+        "url": "https://www.tmtpost.com/8250070.html",
         "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Tue, 22 Dec 2026 09:47:53 +0800"
+        "publish_time": "Wed, 23 Dec 2026 10:59:21 +0800"
       }
     ],
     "国际科技新闻": [
-      {
-        "title": "郭明錤曝OpenAI首款AI硬件；DeepSeek出现月内第五次故障；波士顿动力机器狗开始送快递｜AI早班车 - 凤凰网科技",
-        "title_en": "",
-        "summary": "郭明錤曝OpenAI首款AI硬件；DeepSeek出现月内第五次故障；波士顿动力机器狗开始送快递｜AI早班车&nbsp;&nbsp;凤凰网科技",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fT19WNV9ndFljUmd3bGg5LUlnUFRzcElpUE1PVkowaFJacVd6Tk9ZejBSV1FHNnBCVnlYaUVVbHY2UUlkQVBCYW5MY18?oc=5",
-        "source": "凤凰网科技",
-        "publish_time": "Wed, 16 Dec 2026 00:31:01 GMT"
-      },
-      {
-        "title": "美国四州起诉OpenAI、Anthropic、Google和Meta，矛头直指高风险AI - Pasquale Pillitteri",
-        "title_en": "",
-        "summary": "美国四州起诉OpenAI、Anthropic、Google和Meta，矛头直指高风险AI&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkFtbmxrcWV5YUxWQWZHbkxCTXZzSnRVLThGYV9abGxuaDBFdVJOb1NwTDdRakN0Ykh4amU4TFRUZzJKMkFKOTR0QUhSb0JHbGdlRFBTZFlKNHhuQXhVVEtOS3E3ZlZtZE1ZemgyVUhJNFhTYUw2c2hYRFpzcDZ3clNqQzJxREFhOWc?oc=5",
-        "source": "Pasquale Pillitteri",
-        "publish_time": "Wed, 16 Dec 2026 08:00:00 GMT"
-      },
       {
         "title": "AI竞争对手与云计算巨头罕见联合发声,呼吁加快向后量子加密迁移 - CEO Economy",
         "title_en": "",
@@ -107,6 +91,14 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjBmRjFxQmdCMjFrWTVfdXBnQUlFYThDRmxJcEQyTlBtbzFQZ0tzdzMzd1BrMk9PZEk1dGNaSTYtQ0pvaC1uN1U3RG5aN3VaY09mdGVhYzh2N25ab0ZreUE2bTN2WGQ3RUlCMno0OVZFN0RzRVFvbHdtZTdEQ29INFBZM2dUbzgxZk42VUxOUEY5dWtnOUE?oc=5",
         "source": "CEO Economy",
         "publish_time": "Mon, 07 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "意大利就用户数据向谷歌、Spotify和TikTok追缴增值税 - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "意大利就用户数据向谷歌、Spotify和TikTok追缴增值税&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPREs4aWlQbGFkOFQtZ3FBYmhkMndpaTRVbGZDaHI5MEc1TnZ3N2YxUkVrVnF2Z0xRZlFhQUc2dnA1RkliVzFEdnBtVk01UGZ0b3Z1TmU3S0x0WGJvSWRFeG9MaVotQTBXczZZMUhUNmpTN1BTVFp6Y1V6WV9JdG9XcXRuejBlSzRoLVctdg?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Tue, 22 Dec 2026 18:32:04 GMT"
       },
       {
         "title": "谁在给 AI 付账单：八大科技巨头的万亿投注版图 - 36Kr",
@@ -149,6 +141,14 @@
         "publish_time": "Fri, 18 Dec 2026 21:00:43 GMT"
       },
       {
+        "title": "美国四州起诉OpenAI、Anthropic、Google和Meta，矛头直指高风险AI - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "美国四州起诉OpenAI、Anthropic、Google和Meta，矛头直指高风险AI&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkFtbmxrcWV5YUxWQWZHbkxCTXZzSnRVLThGYV9abGxuaDBFdVJOb1NwTDdRakN0Ykh4amU4TFRUZzJKMkFKOTR0QUhSb0JHbGdlRFBTZFlKNHhuQXhVVEtOS3E3ZlZtZE1ZemgyVUhJNFhTYUw2c2hYRFpzcDZ3clNqQzJxREFhOWc?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Wed, 16 Dec 2026 08:00:00 GMT"
+      },
+      {
         "title": "xAI 流失了 40 人给 OpenAI，只获得了 14 人；Meta 派出了 81 名成员。 - FourWeekMBA",
         "title_en": "",
         "summary": "xAI 流失了 40 人给 OpenAI，只获得了 14 人；Meta 派出了 81 名成员。&nbsp;&nbsp;FourWeekMBA",
@@ -157,12 +157,12 @@
         "publish_time": "Sun, 13 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "美国中情局向OpenAI、Anthropic、谷歌、Meta和xAI分享机密情报 - Pasquale Pillitteri",
+        "title": "烧钱不灵了！微软Meta踩AI扩张刹车 苹果凭稳健成AI大赢家 - 36Kr",
         "title_en": "",
-        "summary": "美国中情局向OpenAI、Anthropic、谷歌、Meta和xAI分享机密情报&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUcyTDE3REJiTDRoRk04bzRqa0thOXduSEVIbFFqNUtqakRxNWJuNFV5aGdLTUFBQWJDNEJiZ1pTZ1dHd3lRQkMtXzBCeHN1c1UwaVVtN3ByMlRUYTJpNjVIT0o5dngyMEp2NHJiaDBjSXVpRGFTWW45bXkyeGh3V3lyZFZTdGhfVU1YMUpBX2xrMi1UaFFNNWVWaDZfQ0xGRmY1US1sa0ZqaW54amd3?oc=5",
-        "source": "Pasquale Pillitteri",
-        "publish_time": "Wed, 09 Dec 2026 08:00:00 GMT"
+        "summary": "烧钱不灵了！微软Meta踩AI扩张刹车 苹果凭稳健成AI大赢家&nbsp;&nbsp;36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcndOZVlOYWJCaU5ncGM0aFRkRm5FWmh4LXhsWGU1V3k3QkUzRlRHbHhlYThFdUd2dXAxR3dBVTY0Vzgtb2RrTjlaNkFEWkJGWDY0?oc=5",
+        "source": "36Kr",
+        "publish_time": "Fri, 16 Oct 2026 13:42:00 GMT"
       }
     ],
     "国内新消费新闻": [],
@@ -184,6 +184,14 @@
         "publish_time": "Wed, 01 Jul 2026 07:00:00 GMT"
       },
       {
+        "title": "Four Chinese Cross-Border E-Commerce 'Dragons' Challenge Amazon (AI Translation) - Caixin Global",
+        "title_en": "",
+        "summary": "Four Chinese Cross-Border E-Commerce 'Dragons' Challenge Amazon (AI Translation)&nbsp;&nbsp;Caixin Global",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORUIyWXdaeDl1S2pBNGxrdEhBZXUwM3ZGai1IaXFfRUI1b1dkNF9UU1V4OFFIVmVCSVNzUV81RmNaS1UydE4wMW81ZVhSMWszR3hQWG84RGRnU1Z5VlJHdWdoOHpiNGtfRHA4eFBXZ2h0MHVzNlYxUWV6YV9oRXZGckdBay1hQTNtRndGRURBY2JJT0NTajlFdUVNV2U2ZkhuRUY3YjFPa2lJRkRMcG9SREdzRy1oczFOc0JBM0hSSm84RWRoanNzWjdfbW1NWWp0cWM4Yk5SVC1CQW1JeHpPcTJ4MnB2Z2s2OHBZcHRn?oc=5",
+        "source": "Caixin Global",
+        "publish_time": "Sat, 18 May 2024 07:00:00 GMT"
+      },
+      {
         "title": "Walmart, Target, Amazon Lose Holiday Shoppers to China's Shein, Temu - 一财全球Yicai Global",
         "title_en": "",
         "summary": "Walmart, Target, Amazon Lose Holiday Shoppers to China's Shein, Temu&nbsp;&nbsp;一财全球Yicai Global",
@@ -200,28 +208,12 @@
         "publish_time": "Thu, 05 Mar 2026 12:37:32 GMT"
       },
       {
-        "title": "Online Giant JD.com Opens A New Office In Paris - Legal 500",
+        "title": "Chinese Fashion Retailers Adjust to Slower Economic Growth - Yicai Global",
         "title_en": "",
-        "summary": "Online Giant JD.com Opens A New Office In Paris&nbsp;&nbsp;Legal 500",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGFvS2dBQ1FWZTZiQzVsUTcxRmZsZ0t4NFdiZ2wwaFJTYkFfOFNpUksxOFQxOU9QaTFmbC1XeXpUOUltR3l1M3A0RTdpQWlqUDE5S3JjeHc3UVpHYW9uRWxQRVB5dlhueWVlZWQtdlFlU1pwei1qZWlPdDRnZXU4VEpGMnJsNXVaRVdzWFlQV1JFbDZNUS1keFJLU21veU9mUkRTbUY5cTc2V25CVmlrWEsyR1ZtZw?oc=5",
-        "source": "Legal 500",
-        "publish_time": "Fri, 25 Sep 2026 05:54:18 GMT"
-      },
-      {
-        "title": "The Key Trends Shaping China’s Luxury Market - Tencent",
-        "title_en": "",
-        "summary": "The Key Trends Shaping China’s Luxury Market&nbsp;&nbsp;Tencent",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xUHdNd1lTUkkwVlBBRm9DSU5ZZE1vUUFNSWxBbVVfQnFycTZuNFFQUXpZOTY1S2J3dWVkWkVUdGhIZHV0YnBFYmotLXVBeVk4NFZQNzVfR213OGF1bWVTMg?oc=5",
-        "source": "Tencent",
-        "publish_time": "Fri, 28 Jun 2024 07:00:00 GMT"
-      },
-      {
-        "title": "Alibaba’s Taobao Unveils Black Label for Original Premium Fashion Brands - Yicai Global",
-        "title_en": "",
-        "summary": "Alibaba’s Taobao Unveils Black Label for Original Premium Fashion Brands&nbsp;&nbsp;Yicai Global",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVExVcGlvcThXRk5jQ0hMbzBPNG5TcXo3em9xbF91ZHhRM3NxRTFNQ0hLU0RuQTJHRjlLal93aFFXTFhTLU4tRzRlT0lnTktzTWlVN2x2RlBhTVM0SHlXczNBSEFHb1NCRTJIVUtTYnhSWlJKNFpoUkJWSTFPMFRmajZOaTQtaWQ0RFFIZURqQko5Q0ZqOXBiOUg4cUhOeGpJYXkydjRCSQ?oc=5",
+        "summary": "Chinese Fashion Retailers Adjust to Slower Economic Growth&nbsp;&nbsp;Yicai Global",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSW53TFVsUFZXWGtfOEtOWDlsajl3RDk0WXNiRHI1bW9rV0ZCb3hwNWF6RXFKM3NWZUNkSHFFWHlleFhNX0ZGbnhfQXI4b2lmNk92RnJmSWtIYXdIVmRxd0FuSXlHcFJfbGtxallYNHdaeGs1V0tBOUVDci1CbU85UFFNMTRWU21UaEk3cnBfT3gzdG8xQnc?oc=5",
         "source": "Yicai Global",
-        "publish_time": "Fri, 28 Aug 2026 05:30:46 GMT"
+        "publish_time": "Fri, 06 Sep 2024 07:00:00 GMT"
       },
       {
         "title": "English Version：Luxury Brands in China Power Ranking 2024 H1 - 华丽志",
@@ -230,6 +222,22 @@
         "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBRcUR2MlBwNEtoZzV4X2s1VHI5MjFUOWU3Tnp3Z1ZSYmM2Uk00ZWxiVXY3MjFuWDIwbjhBbE5SM18?oc=5",
         "source": "华丽志",
         "publish_time": "Sun, 11 Aug 2024 07:00:00 GMT"
+      },
+      {
+        "title": "GREEN CARPET FASHION AWARDS - Prada Group",
+        "title_en": "",
+        "summary": "GREEN CARPET FASHION AWARDS&nbsp;&nbsp;Prada Group",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXWTlkWHpDeExWb3lmSkFlY1o3RkFfZHpUSXE2LVl5bDlPU1p4cm9KaEpUMC0tbTZDNXZseTczeEtQTnhoMlBRTDZHb1l3WTZ5cUs0YkpRTkktdlFRU3lVdG92ekJ4aVNrV3NXQlVsNXg3dnc?oc=5",
+        "source": "Prada Group",
+        "publish_time": "Wed, 09 Dec 2026 03:25:00 GMT"
+      },
+      {
+        "title": "[Preview of the Weekly] Luxury Brands Shift Strategies in China - Caixin Global",
+        "title_en": "",
+        "summary": "[Preview of the Weekly] Luxury Brands Shift Strategies in China&nbsp;&nbsp;Caixin Global",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYVE1TlZETlNzNThuTXNDb2l1QjF0TzlRYzBDdElSWG5QMWQ2VGlOU281YW5mcTVfem1LaDJvX2dsaktzdGkyOF92RndKNVozV0x5VkExcTFVdlAtaEFnbm40TzJ1Qzh3d0FXdDhSWHBBb0JjdXNXSjVRbzdtdHo1a3pKXzAzX00tMWpSY09UV2hONmdyWVQwa3FROGRwVnlzM1BuaHZ0TzNoN1hBVmVDaThSWC1jS2JwZVkzSklGZmxvSTZUWkV3bU9oVndOUGNDSTUzdFhWT1c1Y2RxN29Rb2pJS3VVYUMwTjh3dkhKOXdaaTF5R1gxd28td2g?oc=5",
+        "source": "Caixin Global",
+        "publish_time": "Sat, 02 Dec 2023 08:00:00 GMT"
       }
     ]
   }
