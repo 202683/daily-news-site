@@ -1,96 +1,15 @@
 {
-  "update_time": "2026-12-24 15:26:59",
+  "update_time": "2026-12-25 15:41:25",
   "sections": {
-    "国内科技新闻": [
-      {
-        "title": "Bitdeer Expands AI Infrastructure Business With Low-Cost, High-Speed Inference",
-        "title_en": "",
-        "summary": "At the NEX-T 2026 Demo Event at Stanford, the Singapore-headquartered Nasdaq-listed company showcased how developers can turn a simple text prompt into a playable game, as it turns growing market d...",
-        "url": "https://www.tmtpost.com/8251803.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 14:42:05 +0800"
-      },
-      {
-        "title": "印尼改写2027年金属市场：铝增产近140万吨，镍配额压到2.5亿湿吨",
-        "title_en": "",
-        "summary": "印尼原生镍产量增速若降至3%，全球供需或接近平衡。",
-        "url": "https://www.tmtpost.com/8251546.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 12:02:00 +0800"
-      },
-      {
-        "title": "AI上岗、零工当道，2026酒店人才风向悄然换轨",
-        "title_en": "",
-        "summary": "新一年的酒店人力市场，或许不再是单纯的招人留人游戏。",
-        "url": "https://www.tmtpost.com/8251543.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:54:00 +0800"
-      },
-      {
-        "title": "2026，影视综失去了给观众排班的权力",
-        "title_en": "",
-        "summary": "在可供观看的内容越来越多的时代，能够让人重新决定自己的日程，才是最昂贵的文化生产力。",
-        "url": "https://www.tmtpost.com/8251537.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:50:00 +0800"
-      },
-      {
-        "title": "AI办公是操作系统级别的变革吗？",
-        "title_en": "",
-        "summary": "历代操作系统级的变革，都遵循这样的标准与逻辑。",
-        "url": "https://www.tmtpost.com/8251445.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:44:00 +0800"
-      },
-      {
-        "title": "消失的500万单外卖",
-        "title_en": "",
-        "summary": "那500万单，大概不会有人专门去找了。",
-        "url": "https://www.tmtpost.com/8251396.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:40:00 +0800"
-      },
-      {
-        "title": "全球TOP级游戏主播做AI游戏，AI集体“发疯”，还惊动了Codex负责人？",
-        "title_en": "",
-        "summary": "从Claude到GPT，一支AI游戏开发团队。",
-        "url": "https://www.tmtpost.com/8249302.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:33:42 +0800"
-      },
-      {
-        "title": "土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
-        "title_en": "",
-        "summary": "当AI开始替消费者做第一轮筛选，那些依赖话术、包装和平台算法偏好的竞争策略正在失效，而沉淀了真实合同、质检记录和履约数据的商家，会更容易在机器的判断中被“看见”。",
-        "url": "https://www.tmtpost.com/8251553.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:33:13 +0800"
-      },
-      {
-        "title": "万亿大模型巨头，开始抢制药生意",
-        "title_en": "",
-        "summary": "宏大叙事的另一面。",
-        "url": "https://www.tmtpost.com/8251457.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:30:56 +0800"
-      },
-      {
-        "title": "属于司美格鲁肽与替尔泊肽的时代终将过去",
-        "title_en": "",
-        "summary": "一场医学哲学的升华。",
-        "url": "https://www.tmtpost.com/8251469.html",
-        "source": "钛媒体：引领未来商业与生活新知",
-        "publish_time": "Thu, 24 Dec 2026 11:30:51 +0800"
-      }
-    ],
+    "国内科技新闻": [],
     "国际科技新闻": [
       {
-        "title": "消息称甲骨文考虑裁员4.1万人，押注950亿美元AI投资 - Pasquale Pillitteri",
+        "title": "OpenAI确认1月15日起停止支持Intel Mac上的ChatGPT和Codex - Pasquale Pillitteri",
         "title_en": "",
-        "summary": "消息称甲骨文考虑裁员4.1万人，押注950亿美元AI投资&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sbmN0WWlBYVhEdkVENkljY2xjVWNJZjVZWmtSNjNBcnlacXNXN29uUGlqWjBVZ3pBeHI0VHpZUUMyeS16WDd6c3ZUWkZYOE44MUJkcXlSMngweFByNzZnV09hQjhDdFhnWUZMbUc4YkNLcDVpS1E?oc=5",
+        "summary": "OpenAI确认1月15日起停止支持Intel Mac上的ChatGPT和Codex&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMDgtRlVjSjZoaXM3RVl4R3VZNXQtT3N3c1FXdTJXV1c2OVp0X29lWkx6bWNPX29rdzRpMU8tUkRkM0xxOVRsLTg4SmQ5ZlY5OGZaM2N2cnV0d1NjWmQ4c21rQWMyUmN4R0dTZE5kYUZiZ0F1UzViem94bHhCZDJjSUZDSEFUZDJnQXZnTGxZNHJKdTZS?oc=5",
         "source": "Pasquale Pillitteri",
-        "publish_time": "Wed, 23 Dec 2026 22:56:07 GMT"
+        "publish_time": "Thu, 24 Dec 2026 15:06:26 GMT"
       },
       {
         "title": "AI竞争对手与云计算巨头罕见联合发声,呼吁加快向后量子加密迁移 - CEO Economy",
@@ -109,12 +28,12 @@
         "publish_time": "Sat, 29 Aug 2026 07:00:00 GMT"
       },
       {
-        "title": "Scale AI 校友：78 人现就职于 Meta，64 人就职于 OpenAI，46 人就职于 xAI - FourWeekMBA",
+        "title": "AI投资从算力走向应用，苹果有望成为下一阶段的赢家 - TradingKey",
         "title_en": "",
-        "summary": "Scale AI 校友：78 人现就职于 Meta，64 人就职于 OpenAI，46 人就职于 xAI&nbsp;&nbsp;FourWeekMBA",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ1hVRGVMRjZfaWdxNk5hcmFrZ0NiSlQ1TGt6NGQ4QUJDUW1LZlBvczJMM0h4QXFNNWQxbUZqSVI4S3BNd1V2dFY5M0RiV0l4WGVweG9rZF9uLWtsbkhyT1h1bEt3S2FFVDFWOFlzRXJJMElsTXlpd09haXA2dUhSeGdNNTVOcXJ4a3FzUDhiX1c?oc=5",
-        "source": "FourWeekMBA",
-        "publish_time": "Sun, 13 Dec 2026 08:00:00 GMT"
+        "summary": "AI投资从算力走向应用，苹果有望成为下一阶段的赢家&nbsp;&nbsp;TradingKey",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRThrUVVsT0pYNnRpeFd3TWhvSEZUWmYyY0F5YzY4YkJ4MGg4SWk2NFNnWFlrU3ZVbWFneHVHcWsyNy1jc2JfQzB3Ui1Jd0dSWjVvUjFJcV9KcmwyLVpZQ29FcE94ZW1WVWRna3JRdGk2LU01V2toNm56cThmM3hkM2UwRDFFSy1Pakctc3JzRm4xOWFIYUQ2X1d5aTl3emhiZFJzZG82TGdfVXpIVkZHTTZyREpqM2VQ?oc=5",
+        "source": "TradingKey",
+        "publish_time": "Wed, 23 Dec 2026 14:45:00 GMT"
       },
       {
         "title": "苹果在AI军备竞赛中选择旁观策略引发行业争议 - 虎嗅网",
@@ -125,12 +44,12 @@
         "publish_time": "Fri, 15 May 2026 07:00:00 GMT"
       },
       {
-        "title": "秘密会议、高管出局、押注谷歌Gemini——新Siri能否救赎库克的最后一战？ - 华尔街见闻",
+        "title": "ChatGPT 和 Codex 现在可以生成声音、音效和音乐 - Pasquale Pillitteri",
         "title_en": "",
-        "summary": "秘密会议、高管出局、押注谷歌Gemini——新Siri能否救赎库克的最后一战？&nbsp;&nbsp;华尔街见闻",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UOFZjYVgzVzdDWEg1T2hZQUs0OW16dUFBUVNLem9xWUpaSmx3QzN3LVVPZFFlbkdVVWVPUXpndzRGZzhLQjRSMUd6dFJTTVB1Q1pr?oc=5",
-        "source": "华尔街见闻",
-        "publish_time": "Mon, 08 Jun 2026 07:00:00 GMT"
+        "summary": "ChatGPT 和 Codex 现在可以生成声音、音效和音乐&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdDZGX1E2NmFodFZvdlZ0QmZpTlY3ZW1sY2VEZU0yd0FKeXZJVl9zWjdSRm91c01mZDJMbTdnM25zNnBnWHFFUUFHMU1DZXo1S2dId3psUTJzdC0wMHdGMmExODFtN3MzQmc5UWJnLVQxbE5nU3NYRi1WdVlndHFPTVpKTlRaSTNEM1Uw?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Thu, 24 Dec 2026 08:33:57 GMT"
       },
       {
         "title": "微软加速推进后量子加密，目标于2027年底前完成，理由是人工智能攻击风险 - news.lavx.hu",
@@ -141,14 +60,6 @@
         "publish_time": "Fri, 18 Dec 2026 21:00:43 GMT"
       },
       {
-        "title": "Gemini 和 Grok 对簿公堂,两个家庭两天内起诉 Google 与 xAI - Pasquale Pillitteri",
-        "title_en": "",
-        "summary": "Gemini 和 Grok 对簿公堂,两个家庭两天内起诉 Google 与 xAI&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRy1MV2ZCSkdxeWdrbXNZcTRQTUN2TlBoN2pSUWhNMG0wcW5BbTc2RXVNMFhpdXc1VGV2SDBfT2p1U1pIOXZFdXQ2MlhZbFZvQW5oRFpxTHZadnBUMkR6aEZjajduc2V2d2RoQjNWZTRnNDE4QWlZb3czWHN1NEV5WDJ5Vk1Rc3VN?oc=5",
-        "source": "Pasquale Pillitteri",
-        "publish_time": "Sat, 19 Dec 2026 13:19:03 GMT"
-      },
-      {
         "title": "烧钱不灵了！微软Meta踩AI扩张刹车 苹果凭稳健成AI大赢家 - 36Kr",
         "title_en": "",
         "summary": "烧钱不灵了！微软Meta踩AI扩张刹车 苹果凭稳健成AI大赢家&nbsp;&nbsp;36Kr",
@@ -157,12 +68,20 @@
         "publish_time": "Fri, 16 Oct 2026 13:42:00 GMT"
       },
       {
-        "title": "美国中情局向OpenAI、Anthropic、谷歌、Meta和xAI分享机密情报 - Pasquale Pillitteri",
+        "title": "阿姆斯特丹法院禁止Meta眼镜在荷兰销售 - Pasquale Pillitteri",
         "title_en": "",
-        "summary": "美国中情局向OpenAI、Anthropic、谷歌、Meta和xAI分享机密情报&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUcyTDE3REJiTDRoRk04bzRqa0thOXduSEVIbFFqNUtqakRxNWJuNFV5aGdLTUFBQWJDNEJiZ1pTZ1dHd3lRQkMtXzBCeHN1c1UwaVVtN3ByMlRUYTJpNjVIT0o5dngyMEp2NHJiaDBjSXVpRGFTWW45bXkyeGh3V3lyZFZTdGhfVU1YMUpBX2xrMi1UaFFNNWVWaDZfQ0xGRmY1US1sa0ZqaW54amd3?oc=5",
+        "summary": "阿姆斯特丹法院禁止Meta眼镜在荷兰销售&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMF8tOElXeTZQVllGMjVSU3lHX3J3NU1ucHhOQ3lEMmV3bjZiaWRaWE5Zc2tJdEplbjNxRzdYNGFuWTQ4WHNTdTRBakNrQ012SkVuQWtzSks0ZFcxZ2J4bUtpV25pbGo1Tm5heGhOVnNMeVZjZHVBNjE4VG1zZ3I5ZUlTZ0ZWeFNRZV9vZ29B?oc=5",
         "source": "Pasquale Pillitteri",
-        "publish_time": "Wed, 09 Dec 2026 08:00:00 GMT"
+        "publish_time": "Thu, 24 Dec 2026 15:06:26 GMT"
+      },
+      {
+        "title": "消息称甲骨文考虑裁员4.1万人，押注950亿美元AI投资 - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "消息称甲骨文考虑裁员4.1万人，押注950亿美元AI投资&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sbmN0WWlBYVhEdkVENkljY2xjVWNJZjVZWmtSNjNBcnlacXNXN29uUGlqWjBVZ3pBeHI0VHpZUUMyeS16WDd6c3ZUWkZYOE44MUJkcXlSMngweFByNzZnV09hQjhDdFhnWUZMbUc4YkNLcDVpS1E?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Wed, 23 Dec 2026 22:56:07 GMT"
       }
     ],
     "国内新消费新闻": [],
@@ -190,6 +109,14 @@
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORUIyWXdaeDl1S2pBNGxrdEhBZXUwM3ZGai1IaXFfRUI1b1dkNF9UU1V4OFFIVmVCSVNzUV81RmNaS1UydE4wMW81ZVhSMWszR3hQWG84RGRnU1Z5VlJHdWdoOHpiNGtfRHA4eFBXZ2h0MHVzNlYxUWV6YV9oRXZGckdBay1hQTNtRndGRURBY2JJT0NTajlFdUVNV2U2ZkhuRUY3YjFPa2lJRkRMcG9SREdzRy1oczFOc0JBM0hSSm84RWRoanNzWjdfbW1NWWp0cWM4Yk5SVC1CQW1JeHpPcTJ4MnB2Z2s2OHBZcHRn?oc=5",
         "source": "Caixin Global",
         "publish_time": "Sat, 18 May 2024 07:00:00 GMT"
+      },
+      {
+        "title": "U.S. First Stop! Chayan Yese Announces International Expansion - 新湖南",
+        "title_en": "",
+        "summary": "U.S. First Stop! Chayan Yese Announces International Expansion&nbsp;&nbsp;新湖南",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RR0pEZHMxR1drUy0tX29IV2NYeDZxQVhpcEs1TjYxZlU0NVVUM3M4TmExX29jZnVaX3BibHBGZ3JhTHpmMnhaalNDXzBobWsweWp3ZUY0WEtpdTZsLTdj?oc=5",
+        "source": "新湖南",
+        "publish_time": "Thu, 10 Jul 2025 07:00:00 GMT"
       },
       {
         "title": "Luxury mall operator SKP confirms first South China store in Guangzhou - 广州市人民政府",
@@ -224,12 +151,12 @@
         "publish_time": "Wed, 09 Dec 2026 03:25:00 GMT"
       },
       {
-        "title": "[Preview of the Weekly] Luxury Brands Shift Strategies in China - Caixin Global",
+        "title": "Alibaba’s Taobao Unveils Black Label for Original Premium Fashion Brands - Yicai Global",
         "title_en": "",
-        "summary": "[Preview of the Weekly] Luxury Brands Shift Strategies in China&nbsp;&nbsp;Caixin Global",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYVE1TlZETlNzNThuTXNDb2l1QjF0TzlRYzBDdElSWG5QMWQ2VGlOU281YW5mcTVfem1LaDJvX2dsaktzdGkyOF92RndKNVozV0x5VkExcTFVdlAtaEFnbm40TzJ1Qzh3d0FXdDhSWHBBb0JjdXNXSjVRbzdtdHo1a3pKXzAzX00tMWpSY09UV2hONmdyWVQwa3FROGRwVnlzM1BuaHZ0TzNoN1hBVmVDaThSWC1jS2JwZVkzSklGZmxvSTZUWkV3bU9oVndOUGNDSTUzdFhWT1c1Y2RxN29Rb2pJS3VVYUMwTjh3dkhKOXdaaTF5R1gxd28td2g?oc=5",
-        "source": "Caixin Global",
-        "publish_time": "Sat, 02 Dec 2023 08:00:00 GMT"
+        "summary": "Alibaba’s Taobao Unveils Black Label for Original Premium Fashion Brands&nbsp;&nbsp;Yicai Global",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVExVcGlvcThXRk5jQ0hMbzBPNG5TcXo3em9xbF91ZHhRM3NxRTFNQ0hLU0RuQTJHRjlLal93aFFXTFhTLU4tRzRlT0lnTktzTWlVN2x2RlBhTVM0SHlXczNBSEFHb1NCRTJIVUtTYnhSWlJKNFpoUkJWSTFPMFRmajZOaTQtaWQ0RFFIZURqQko5Q0ZqOXBiOUg4cUhOeGpJYXkydjRCSQ?oc=5",
+        "source": "Yicai Global",
+        "publish_time": "Fri, 28 Aug 2026 05:30:46 GMT"
       }
     ]
   }
