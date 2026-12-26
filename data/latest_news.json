@@ -1,7 +1,88 @@
 {
-  "update_time": "2026-12-25 15:41:25",
+  "update_time": "2026-12-26 15:17:12",
   "sections": {
-    "国内科技新闻": [],
+    "国内科技新闻": [
+      {
+        "title": "造模型的人在劝大家睡大觉",
+        "title_en": "",
+        "summary": "“易通缩的事”与“抗通缩的事”。",
+        "url": "https://www.tmtpost.com/8250663.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Sat, 26 Dec 2026 14:27:04 +0800"
+      },
+      {
+        "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+        "title_en": "",
+        "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+        "url": "https://www.tmtpost.com/8253848.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Sat, 26 Dec 2026 11:02:28 +0800"
+      },
+      {
+        "title": "PICO卖到15999，AI能救VR吗？",
+        "title_en": "",
+        "summary": "AI改变了成本账，但没有激活消费市场。",
+        "url": "https://www.tmtpost.com/8253789.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Sat, 26 Dec 2026 10:33:35 +0800"
+      },
+      {
+        "title": "京东纾困追觅背后",
+        "title_en": "",
+        "summary": "京东注资追觅，布局智能硬件，强化物理世界运营能力。",
+        "url": "https://www.tmtpost.com/8253728.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Sat, 26 Dec 2026 10:14:11 +0800"
+      },
+      {
+        "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+        "title_en": "",
+        "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial st...",
+        "url": "https://www.tmtpost.com/8253796.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Sat, 26 Dec 2026 00:13:05 +0800"
+      },
+      {
+        "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
+        "title_en": "",
+        "summary": "一家同时布局健康防护耗材与心脑血管器械的上市公司，其控制权调整，和一家央企合资金融平台股东的股权安排被放进了同一套交易框架之中。",
+        "url": "https://www.tmtpost.com/8253575.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Fri, 25 Dec 2026 20:43:44 +0800"
+      },
+      {
+        "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
+        "title_en": "",
+        "summary": "源氏木语首次对外开放功能沙发完整制造链路；斯凯奇公布2027年跑步品类规划。",
+        "url": "https://www.tmtpost.com/8253478.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Fri, 25 Dec 2026 20:35:12 +0800"
+      },
+      {
+        "title": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
+        "title_en": "",
+        "summary": "彭海荣家族最近在资本市场上相当活跃。",
+        "url": "https://www.tmtpost.com/8253648.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Fri, 25 Dec 2026 20:29:52 +0800"
+      },
+      {
+        "title": "FSD正开向全球，谁来给中国的智驾定价？",
+        "title_en": "",
+        "summary": "卡住FSD在中国普及的，不只是价格。",
+        "url": "https://www.tmtpost.com/8253250.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Fri, 25 Dec 2026 19:07:10 +0800"
+      },
+      {
+        "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+        "title_en": "",
+        "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+        "url": "https://www.tmtpost.com/8252822.html",
+        "source": "钛媒体：引领未来商业与生活新知",
+        "publish_time": "Fri, 25 Dec 2026 19:07:08 +0800"
+      }
+    ],
     "国际科技新闻": [
       {
         "title": "OpenAI确认1月15日起停止支持Intel Mac上的ChatGPT和Codex - Pasquale Pillitteri",
@@ -52,14 +133,6 @@
         "publish_time": "Thu, 24 Dec 2026 08:33:57 GMT"
       },
       {
-        "title": "微软加速推进后量子加密，目标于2027年底前完成，理由是人工智能攻击风险 - news.lavx.hu",
-        "title_en": "",
-        "summary": "微软加速推进后量子加密，目标于2027年底前完成，理由是人工智能攻击风险&nbsp;&nbsp;news.lavx.hu",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNR0xES1JzVUxJNm1iSmJFWFlwVGZUekxLU3FOLVI3T19EZWROckgtTVNXdUhIaTFubmVTdm1yZzRsZEcxLTVDc0ZMOUNseUxIWmtReGFVQkNRRUpyTXhTU2FpaEk2UzQ1SXIxNUhOZkhidzl3cFhNTmZZWjBncU1nQU1mSzdwUkwtZkt0bVVXZjUwWWZYczJYcVgyaTc2VjMtWFVYTndGT0FkdFEzRkFqOWR0cGpUazhHRzctekhXOFZ4RjJCMTZGUWMyb2JGUkJuTmlGeW5scm5oV3BoQmZleXdJS3djRUZKd0xFd0lTZXZ1T1dWZU9vSHFR?oc=5",
-        "source": "news.lavx.hu",
-        "publish_time": "Fri, 18 Dec 2026 21:00:43 GMT"
-      },
-      {
         "title": "烧钱不灵了！微软Meta踩AI扩张刹车 苹果凭稳健成AI大赢家 - 36Kr",
         "title_en": "",
         "summary": "烧钱不灵了！微软Meta踩AI扩张刹车 苹果凭稳健成AI大赢家&nbsp;&nbsp;36Kr",
@@ -68,20 +141,28 @@
         "publish_time": "Fri, 16 Oct 2026 13:42:00 GMT"
       },
       {
-        "title": "阿姆斯特丹法院禁止Meta眼镜在荷兰销售 - Pasquale Pillitteri",
-        "title_en": "",
-        "summary": "阿姆斯特丹法院禁止Meta眼镜在荷兰销售&nbsp;&nbsp;Pasquale Pillitteri",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMF8tOElXeTZQVllGMjVSU3lHX3J3NU1ucHhOQ3lEMmV3bjZiaWRaWE5Zc2tJdEplbjNxRzdYNGFuWTQ4WHNTdTRBakNrQ012SkVuQWtzSks0ZFcxZ2J4bUtpV25pbGo1Tm5heGhOVnNMeVZjZHVBNjE4VG1zZ3I5ZUlTZ0ZWeFNRZV9vZ29B?oc=5",
-        "source": "Pasquale Pillitteri",
-        "publish_time": "Thu, 24 Dec 2026 15:06:26 GMT"
-      },
-      {
         "title": "消息称甲骨文考虑裁员4.1万人，押注950亿美元AI投资 - Pasquale Pillitteri",
         "title_en": "",
         "summary": "消息称甲骨文考虑裁员4.1万人，押注950亿美元AI投资&nbsp;&nbsp;Pasquale Pillitteri",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sbmN0WWlBYVhEdkVENkljY2xjVWNJZjVZWmtSNjNBcnlacXNXN29uUGlqWjBVZ3pBeHI0VHpZUUMyeS16WDd6c3ZUWkZYOE44MUJkcXlSMngweFByNzZnV09hQjhDdFhnWUZMbUc4YkNLcDVpS1E?oc=5",
         "source": "Pasquale Pillitteri",
         "publish_time": "Wed, 23 Dec 2026 22:56:07 GMT"
+      },
+      {
+        "title": "美国中情局向OpenAI、Anthropic、谷歌、Meta和xAI分享机密情报 - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "美国中情局向OpenAI、Anthropic、谷歌、Meta和xAI分享机密情报&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUcyTDE3REJiTDRoRk04bzRqa0thOXduSEVIbFFqNUtqakRxNWJuNFV5aGdLTUFBQWJDNEJiZ1pTZ1dHd3lRQkMtXzBCeHN1c1UwaVVtN3ByMlRUYTJpNjVIT0o5dngyMEp2NHJiaDBjSXVpRGFTWW45bXkyeGh3V3lyZFZTdGhfVU1YMUpBX2xrMi1UaFFNNWVWaDZfQ0xGRmY1US1sa0ZqaW54amd3?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Wed, 09 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "阿姆斯特丹法院禁止Meta眼镜在荷兰销售 - Pasquale Pillitteri",
+        "title_en": "",
+        "summary": "阿姆斯特丹法院禁止Meta眼镜在荷兰销售&nbsp;&nbsp;Pasquale Pillitteri",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMF8tOElXeTZQVllGMjVSU3lHX3J3NU1ucHhOQ3lEMmV3bjZiaWRaWE5Zc2tJdEplbjNxRzdYNGFuWTQ4WHNTdTRBakNrQ012SkVuQWtzSks0ZFcxZ2J4bUtpV25pbGo1Tm5heGhOVnNMeVZjZHVBNjE4VG1zZ3I5ZUlTZ0ZWeFNRZV9vZ29B?oc=5",
+        "source": "Pasquale Pillitteri",
+        "publish_time": "Thu, 24 Dec 2026 15:06:26 GMT"
       }
     ],
     "国内新消费新闻": [],
@@ -151,12 +232,12 @@
         "publish_time": "Wed, 09 Dec 2026 03:25:00 GMT"
       },
       {
-        "title": "Alibaba’s Taobao Unveils Black Label for Original Premium Fashion Brands - Yicai Global",
+        "title": "[Preview of the Weekly] Luxury Brands Shift Strategies in China - Caixin Global",
         "title_en": "",
-        "summary": "Alibaba’s Taobao Unveils Black Label for Original Premium Fashion Brands&nbsp;&nbsp;Yicai Global",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVExVcGlvcThXRk5jQ0hMbzBPNG5TcXo3em9xbF91ZHhRM3NxRTFNQ0hLU0RuQTJHRjlLal93aFFXTFhTLU4tRzRlT0lnTktzTWlVN2x2RlBhTVM0SHlXczNBSEFHb1NCRTJIVUtTYnhSWlJKNFpoUkJWSTFPMFRmajZOaTQtaWQ0RFFIZURqQko5Q0ZqOXBiOUg4cUhOeGpJYXkydjRCSQ?oc=5",
-        "source": "Yicai Global",
-        "publish_time": "Fri, 28 Aug 2026 05:30:46 GMT"
+        "summary": "[Preview of the Weekly] Luxury Brands Shift Strategies in China&nbsp;&nbsp;Caixin Global",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYVE1TlZETlNzNThuTXNDb2l1QjF0TzlRYzBDdElSWG5QMWQ2VGlOU281YW5mcTVfem1LaDJvX2dsaktzdGkyOF92RndKNVozV0x5VkExcTFVdlAtaEFnbm40TzJ1Qzh3d0FXdDhSWHBBb0JjdXNXSjVRbzdtdHo1a3pKXzAzX00tMWpSY09UV2hONmdyWVQwa3FROGRwVnlzM1BuaHZ0TzNoN1hBVmVDaThSWC1jS2JwZVkzSklGZmxvSTZUWkV3bU9oVndOUGNDSTUzdFhWT1c1Y2RxN29Rb2pJS3VVYUMwTjh3dkhKOXdaaTF5R1gxd28td2g?oc=5",
+        "source": "Caixin Global",
+        "publish_time": "Sat, 02 Dec 2023 08:00:00 GMT"
       }
     ]
   }
